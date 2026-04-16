@@ -10,6 +10,7 @@ import { includes } from './includes.js'
 import { join } from './join.js'
 import { concat } from './concat.js'
 import { flatFlatmap } from './flat-flatmap.js'
+import { sort } from './sort.js'
 
 document.querySelector('#app').innerHTML = `
   <h1>Mutabilidad e Inmutabilidad</h1>
@@ -26,6 +27,7 @@ includes()
 join()
 concat()
 flatFlatmap()
+sort()
 
 
 
