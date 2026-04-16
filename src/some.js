@@ -3,6 +3,11 @@ import { areIntervalsOverlapping } from "date-fns";
 function some() {
     console.log("::--------------some--------------::");
 
+    //some sirve para validar si al menos un 
+    // elemento de un array cumple con una condición
+    // retorna true si al menos uno cumple con la
+    //  condición, false si ninguno cumple
+
     //validar si hay numeros pares
     const numbers = [1, 2, 3, 4, 5];
     const hasEven = numbers.some((number) => number % 2 === 0);
